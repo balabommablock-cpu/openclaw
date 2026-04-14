@@ -1,0 +1,15 @@
+# Claude project config
+.claude/
+
+# LLMFit is a separate repo (fork of AlexsJones/llmfit)
+llmfit/
+
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
